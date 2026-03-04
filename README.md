@@ -2,7 +2,7 @@
 
 **Versiyon:** 1.0.0
 **Tarih:** 04 Mart 2026
-**Hazırlayan:** Raycast AI
+**Hazırlayan:** İlker Çalım
 **Durum:** Final Draft
 
 ---
